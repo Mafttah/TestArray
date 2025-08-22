@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TestArray.Console.Models
+{
+    public class Ogrenci
+    {
+        public string AdiSoyadi { get; set; }
+        public int Yas { get; set; }
+        public string Cinsiyet { get; set; }
+    }
+}
